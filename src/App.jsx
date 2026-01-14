@@ -3,6 +3,15 @@ import './App.css'
 import NET from 'vanta/src/vanta.net'
 import { ReactTyped } from 'react-typed'
 import { motion } from 'framer-motion'
+import experienceIcon from './images/icons8-google-code-50.png'
+import experienceIcon2 from './images/icons8-react-48.png'
+import experienceIcon3 from './images/icons8-css-50.png'
+import projectIcon from './images/projectIcon.png'
+import projectIcon2 from './images/projectIcon2.png'
+import projectIcon3 from './images/projectIcon3.png'
+import projectIcon4 from './images/projectIcon4.png'
+import vk from './images/vk.png'
+import tg from './images/tg.png'
 
 function App() {
 
@@ -110,7 +119,7 @@ function App() {
 							>
 								<div className='experience-wrapper'>
 									<img
-										src='/images/icons8-google-code-50.png'
+										src={experienceIcon}
 										alt=''
 										width={'50px'}
 										height={'50px'}
@@ -139,7 +148,7 @@ function App() {
 							>
 								<div className='experience-wrapper'>
 									<img
-										src='/images/icons8-react-48.png'
+										src={experienceIcon2}
 										alt=''
 										width={'50px'}
 										height={'50px'}
@@ -167,7 +176,7 @@ function App() {
 							>
 								<div className='experience-wrapper'>
 									<img
-										src='/images/icons8-css-50.png'
+										src={experienceIcon3}
 										alt=''
 										width={'50px'}
 										height={'50px'}
@@ -246,7 +255,7 @@ function App() {
 									transition={{ duration: 1 }}
 								>
 									<img
-										src='/images/2024-12-31_22-45-06.png'
+										src={projectIcon}
 										alt=''
 										width={'500px'}
 										height={'300px'}
@@ -273,7 +282,7 @@ function App() {
 									transition={{ duration: 1 }}
 								>
 									<img
-										src='/images/Снимок экрана 2024-12-31 224951.png'
+										src={projectIcon2}
 										alt=''
 										width={'500px'}
 										height={'300px'}
@@ -300,7 +309,7 @@ function App() {
 									transition={{ duration: 1 }}
 								>
 									<img
-										src='/images/Снимок экрана 2024-12-31 225155.png'
+										src={projectIcon3}
 										alt=''
 										width={'500px'}
 										height={'300px'}
@@ -329,7 +338,7 @@ function App() {
 									transition={{ duration: 1 }}
 								>
 									<img
-										src='/images/friendly-toffee-c749aa.netlify.app_.png'
+										src={projectIcon4}
 										alt=''
 										width={'500px'}
 										height={'300px'}
@@ -367,7 +376,7 @@ function App() {
 									rel='noreferrer'
 								>
 									<div className='contact'>
-										<img src='/images/tg.png' alt='' className='tg-icon' />
+										<img src={tg} alt='' className='tg-icon' />
 										<div className='contact-name tg-contact roboto-mono'>
 											Телеграм
 										</div>
@@ -379,7 +388,7 @@ function App() {
 									rel='noreferrer'
 								>
 									<div className='contact'>
-										<img src='/images/vk.png' alt='' className='vk-icon' />
+										<img src={vk} alt='' className='vk-icon' />
 										<div className='contact-name vk-contact roboto-mono'>
 											Вконтакте
 										</div>
@@ -394,18 +403,18 @@ function App() {
 							whileInView={{ opacity: 1, x: 0 }}
 							transition={{ duration: 1 }}
 						>
-							<div className='left-review'>
-								<div className='review '>
-									<div className='review-description roboto-mono'>
-										С данным фрилансером работали несколько раз. Обращался как
-										по вопросам вёрстки, так и по вопросам дизайна (создание
-										макета в Figma). Всегда был на связи, оперативно вносил
-										необходимые правки. Сотрудничеством остался доволен.
-										Рекомендую обращаться!
-									</div>
-									<div className='author-name'>- Ruslan Islamov</div>
+							{/* <div className='left-review'> */}
+							<div className='review left-review'>
+								<div className='review-description roboto-mono'>
+									С данным фрилансером работали несколько раз. Обращался как по
+									вопросам вёрстки, так и по вопросам дизайна (создание макета в
+									Figma). Всегда был на связи, оперативно вносил необходимые
+									правки. Сотрудничеством остался доволен. Рекомендую
+									обращаться!
 								</div>
+								<div className='author-name'>- Ruslan Islamov</div>
 							</div>
+							{/* </div> */}
 
 							<div className='right-reviews'>
 								<div className='review top-right-review'>
